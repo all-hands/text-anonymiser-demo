@@ -1,0 +1,78 @@
+{"id": "en-001", "text": "Professor Sarah Johnson gave excellent feedback on my dissertation draft.", "lang": "en", "spans": [{"start": 10, "end": 23, "label": "NAME"}]}
+{"id": "en-002", "text": "The supervision by Dr. Michael Chen was thorough and supportive.", "lang": "en", "spans": [{"start": 23, "end": 35, "label": "NAME"}]}
+{"id": "en-003", "text": "Miller was very responsive to emails throughout the semester.", "lang": "en", "spans": [{"start": 0, "end": 6, "label": "NAME"}]}
+{"id": "en-004", "text": "I met with J. van den Berg to discuss the methodology chapter.", "lang": "en", "spans": [{"start": 11, "end": 26, "label": "NAME"}]}
+{"id": "en-005", "text": "Dr. J. van den Berg reviewed my statistical analysis in detail.", "lang": "en", "spans": [{"start": 4, "end": 19, "label": "NAME"}]}
+{"id": "en-028", "text": "John's comments on my introduction were extremely helpful.", "lang": "en", "spans": [{"start": 0, "end": 4, "label": "NAME"}]}
+{"id": "en-029", "text": "I appreciated Van der Meer's patience during the revisions.", "lang": "en", "spans": [{"start": 14, "end": 26, "label": "NAME"}]}
+{"id": "en-030", "text": "The feedback from ANNA KOWALSKI was direct but constructive.", "lang": "en", "spans": [{"start": 18, "end": 31, "label": "NAME"}]}
+{"id": "en-031", "text": "My co-supervisor Marie-Claire Dubois offered a second perspective.", "lang": "en", "spans": [{"start": 17, "end": 36, "label": "NAME"}]}
+{"id": "en-032", "text": "Both Ahmed and Priya joined the writing circle this term.", "lang": "en", "spans": [{"start": 5, "end": 10, "label": "NAME"}, {"start": 15, "end": 20, "label": "NAME"}]}
+{"id": "en-035", "text": "Prof. Elena Rossi supervised the qualitative coding stage.", "lang": "en", "spans": [{"start": 6, "end": 17, "label": "NAME"}]}
+{"id": "en-039", "text": "The dissertation was marked by O'Brien and returned within a week.", "lang": "en", "spans": [{"start": 31, "end": 38, "label": "NAME"}]}
+{"id": "en-040", "text": "Sarah, my second marker, suggested tightening the abstract.", "lang": "en", "spans": [{"start": 0, "end": 5, "label": "NAME"}]}
+{"id": "en-043", "text": "My mentor K.L. Tanaka pushed me to refine the argument.", "lang": "en", "spans": [{"start": 10, "end": 21, "label": "NAME"}]}
+{"id": "en-044", "text": "The panel included Dr. Ahmed Hassan and Ms. Laura Bianchi.", "lang": "en", "spans": [{"start": 23, "end": 35, "label": "NAME"}, {"start": 44, "end": 57, "label": "NAME"}]}
+{"id": "en-006", "text": "You can reach me at s.johnson@example.org for further questions.", "lang": "en", "spans": [{"start": 20, "end": 41, "label": "EMAIL"}]}
+{"id": "en-007", "text": "Please email the coordinator at projects.office@example.org before Friday.", "lang": "en", "spans": [{"start": 32, "end": 59, "label": "EMAIL"}]}
+{"id": "en-033", "text": "Contact a.b.smith@example.org regarding the dataset licence.", "lang": "en", "spans": [{"start": 8, "end": 29, "label": "EMAIL"}]}
+{"id": "en-038", "text": "Reach out to me via t.nguyen@example.org after graduation.", "lang": "en", "spans": [{"start": 20, "end": 40, "label": "EMAIL"}]}
+{"id": "en-008", "text": "My student number is 384726 and it was printed on the cover sheet.", "lang": "en", "spans": [{"start": 21, "end": 27, "label": "ID"}]}
+{"id": "en-009", "text": "The registration listed my ID as 202312345678 by mistake.", "lang": "en", "spans": [{"start": 33, "end": 45, "label": "ID"}]}
+{"id": "en-034", "text": "The IRB approval code 7788990 was issued after review.", "lang": "en", "spans": [{"start": 22, "end": 29, "label": "ID"}]}
+{"id": "en-045", "text": "Student ID 100200300 was flagged in the plagiarism system.", "lang": "en", "spans": [{"start": 11, "end": 20, "label": "ID"}]}
+{"id": "en-010", "text": "Call the secretariat on +44 20 7946 0123 if you need an extension.", "lang": "en", "spans": [{"start": 24, "end": 40, "label": "PHONE"}]}
+{"id": "en-011", "text": "The UK helpdesk number is 020 7946 0456 for enquiries.", "lang": "en", "spans": [{"start": 26, "end": 39, "label": "PHONE"}]}
+{"id": "en-012", "text": "I called +44 20 7946 0958 to reach the London office.", "lang": "en", "spans": [{"start": 9, "end": 25, "label": "PHONE"}, {"start": 39, "end": 45, "label": "LOCATION"}]}
+{"id": "en-013", "text": "My research was conducted at Calder Institute of Arts last year.", "lang": "en", "spans": [{"start": 29, "end": 53, "label": "ORG"}]}
+{"id": "en-014", "text": "I completed an internship at Larkspur Consulting during the writing phase.", "lang": "en", "spans": [{"start": 29, "end": 48, "label": "ORG"}]}
+{"id": "en-036", "text": "I interviewed staff at Google and Toyota for the case study.", "lang": "en", "spans": [{"start": 23, "end": 29, "label": "ORG"}, {"start": 34, "end": 40, "label": "ORG"}]}
+{"id": "en-015", "text": "The data was collected in Lisbon and Thornwick over two months.", "lang": "en", "spans": [{"start": 26, "end": 32, "label": "LOCATION"}, {"start": 37, "end": 46, "label": "LOCATION"}]}
+{"id": "en-016", "text": "Fieldwork took place in Kenya and Germany during the summer.", "lang": "en", "spans": [{"start": 24, "end": 29, "label": "LOCATION"}, {"start": 34, "end": 41, "label": "LOCATION"}]}
+{"id": "en-041", "text": "During my exchange in Barcelona I gathered survey responses.", "lang": "en", "spans": [{"start": 22, "end": 31, "label": "LOCATION"}]}
+{"id": "en-017", "text": "The final defense is scheduled for June 12, 2024 at noon.", "lang": "en", "spans": [{"start": 35, "end": 48, "label": "DATE"}]}
+{"id": "en-018", "text": "I submitted the first draft on 15 March 2023 as agreed.", "lang": "en", "spans": [{"start": 31, "end": 44, "label": "DATE"}]}
+{"id": "en-037", "text": "The workshop on 2024-09-01 clarified the ethics procedure.", "lang": "en", "spans": [{"start": 16, "end": 26, "label": "DATE"}]}
+{"id": "en-019", "text": "The rubric is available at https://example.org/projects/rubric.pdf online.", "lang": "en", "spans": [{"start": 27, "end": 66, "label": "URL"}]}
+{"id": "en-020", "text": "See www.example.edu/guidelines for formatting rules.", "lang": "en", "spans": [{"start": 4, "end": 30, "label": "URL"}]}
+{"id": "en-021", "text": "You can follow the project updates at @demo_handle_02 on the platform.", "lang": "en", "spans": [{"start": 38, "end": 53, "label": "HANDLE"}]}
+{"id": "en-022", "text": "My supervisor tagged @demo_handle_01 in the shared feedback document.", "lang": "en", "spans": [{"start": 21, "end": 36, "label": "HANDLE"}]}
+{"id": "en-023", "text": "The course QZX90417 covered the statistics I needed for chapter 3.", "lang": "en", "spans": [{"start": 11, "end": 19, "label": "COURSE_CODE"}]}
+{"id": "en-024", "text": "Enrolment in BUS 2050 helped me frame the research question.", "lang": "en", "spans": [{"start": 13, "end": 21, "label": "COURSE_CODE"}]}
+{"id": "en-025", "text": "I struggled with MAN-1234A until the tutor explained the model.", "lang": "en", "spans": [{"start": 17, "end": 26, "label": "COURSE_CODE"}]}
+{"id": "en-026", "text": "The MSc programme prepared me well for a quantitative dissertation.", "lang": "en", "spans": [{"start": 4, "end": 7, "label": "PROGRAM"}]}
+{"id": "en-027", "text": "After my BSc I decided to pursue an MRes in the same department.", "lang": "en", "spans": [{"start": 9, "end": 12, "label": "PROGRAM"}, {"start": 36, "end": 40, "label": "PROGRAM"}]}
+{"id": "en-042", "text": "The PhD cohort met every Tuesday to discuss draft chapters.", "lang": "en", "spans": [{"start": 4, "end": 7, "label": "PROGRAM"}]}
+{"id": "nl-001", "text": "De begeleiding door Dr. Jan de Vries was zeer behulpzaam.", "lang": "nl", "spans": [{"start": 24, "end": 36, "label": "NAME"}]}
+{"id": "nl-002", "text": "Ik heb mijn verslag besproken met professor Anneke van der Linden.", "lang": "nl", "spans": [{"start": 44, "end": 65, "label": "NAME"}]}
+{"id": "nl-003", "text": "Je kunt mij bereiken op j.dejong@example.org voor vragen.", "lang": "nl", "spans": [{"start": 24, "end": 44, "label": "EMAIL"}]}
+{"id": "nl-004", "text": "Mijn studentnummer is 471852 en staat op het voorblad.", "lang": "nl", "spans": [{"start": 22, "end": 28, "label": "ID"}]}
+{"id": "nl-005", "text": "Bel het secretariaat op 0161 496 0123 voor een afspraak.", "lang": "nl", "spans": [{"start": 24, "end": 37, "label": "PHONE"}]}
+{"id": "nl-006", "text": "Het onderzoek vond plaats in Utrecht en Den Haag afgelopen jaar.", "lang": "nl", "spans": [{"start": 29, "end": 36, "label": "LOCATION"}, {"start": 40, "end": 48, "label": "LOCATION"}]}
+{"id": "nl-007", "text": "Ik liep stage bij de Brightwater Bank tijdens het schrijven van mijn verslag.", "lang": "nl", "spans": [{"start": 21, "end": 37, "label": "ORG"}]}
+{"id": "nl-008", "text": "De presentatie staat gepland op 12 juni 2024 in de ochtend.", "lang": "nl", "spans": [{"start": 32, "end": 44, "label": "DATE"}]}
+{"id": "nl-009", "text": "Het vak QZX93052 gaf mij de basis voor mijn analyse.", "lang": "nl", "spans": [{"start": 8, "end": 16, "label": "COURSE_CODE"}]}
+{"id": "nl-010", "text": "De opmerkingen van Van den Boom waren kritisch maar terecht.", "lang": "nl", "spans": [{"start": 19, "end": 31, "label": "NAME"}]}
+{"id": "nl-011", "text": "Kijk op https://example.org/verslag voor de richtlijnen.", "lang": "nl", "spans": [{"start": 8, "end": 35, "label": "URL"}]}
+{"id": "nl-012", "text": "Mijn begeleider was M. Bakker gedurende het hele traject.", "lang": "nl", "spans": [{"start": 20, "end": 29, "label": "NAME"}]}
+{"id": "de-001", "text": "Die Betreuung durch Dr. Lena Hartmann war sehr hilfreich.", "lang": "de", "spans": [{"start": 24, "end": 37, "label": "NAME"}]}
+{"id": "de-002", "text": "Ich habe meinen Bericht mit Professor Jonas von Albrecht besprochen.", "lang": "de", "spans": [{"start": 38, "end": 56, "label": "NAME"}]}
+{"id": "de-003", "text": "Sie erreichen mich unter l.becker@example.org bei Fragen.", "lang": "de", "spans": [{"start": 25, "end": 45, "label": "EMAIL"}]}
+{"id": "de-004", "text": "Meine Matrikelnummer ist 583914 und steht auf dem Deckblatt.", "lang": "de", "spans": [{"start": 25, "end": 31, "label": "ID"}]}
+{"id": "de-005", "text": "Rufen Sie das Sekretariat unter +49 30 23125 456 an.", "lang": "de", "spans": [{"start": 32, "end": 48, "label": "PHONE"}]}
+{"id": "de-006", "text": "Die Studie fand im letzten Jahr in Leipzig und Freiburg statt.", "lang": "de", "spans": [{"start": 35, "end": 42, "label": "LOCATION"}, {"start": 47, "end": 55, "label": "LOCATION"}]}
+{"id": "neg-en-001", "text": "The literature review took longer than I expected to finish.", "lang": "en", "spans": []}
+{"id": "neg-en-002", "text": "Overall the feedback was clear and helped me improve the structure.", "lang": "en", "spans": []}
+{"id": "neg-en-003", "text": "I found the theoretical framework difficult but ultimately rewarding.", "lang": "en", "spans": []}
+{"id": "neg-en-004", "text": "The methodology section required several rounds of revision.", "lang": "en", "spans": []}
+{"id": "neg-en-005", "text": "My supervisor encouraged me to read more broadly on the topic.", "lang": "en", "spans": []}
+{"id": "neg-en-006", "text": "The results did not fully support the original hypothesis.", "lang": "en", "spans": []}
+{"id": "neg-en-007", "text": "Time management was my biggest challenge during the project.", "lang": "en", "spans": []}
+{"id": "neg-en-008", "text": "The presentation went smoothly and the questions were fair.", "lang": "en", "spans": []}
+{"id": "neg-en-009", "text": "I would recommend starting the data collection much earlier.", "lang": "en", "spans": []}
+{"id": "neg-en-010", "text": "The writing process taught me to value concise arguments.", "lang": "en", "spans": []}
+{"id": "neg-nl-001", "text": "De literatuurstudie kostte meer tijd dan ik had verwacht.", "lang": "nl", "spans": []}
+{"id": "neg-nl-002", "text": "De feedback was duidelijk en heeft mij goed geholpen.", "lang": "nl", "spans": []}
+{"id": "neg-nl-003", "text": "Het theoretisch kader was lastig maar uiteindelijk waardevol.", "lang": "nl", "spans": []}
+{"id": "neg-de-001", "text": "Die Literaturrecherche hat mehr Zeit gekostet als erwartet.", "lang": "de", "spans": []}
+{"id": "neg-de-002", "text": "Das Feedback war klar und hat mir sehr geholfen.", "lang": "de", "spans": []}

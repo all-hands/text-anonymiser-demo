@@ -1,0 +1,26 @@
+corpus: demo/sample_comments.txt
+
+models:
+  - backend: ollama
+    model: llama3.1
+    temperature: 0.3
+
+  - backend: ollama
+    model: qwen2.5:32b
+    temperature: 0.3
+
+  - backend: ollama
+    model: mistral:7b
+    temperature: 0.3
+
+tasks:
+  - paraphrase
+  - risk_scoring
+  - summarization
+
+metrics:
+  - embedding_distance
+  - semantic_similarity
+  - sentiment_preservation
+  - perplexity
+  - fluency

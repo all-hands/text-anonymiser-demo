@@ -1,0 +1,71 @@
+{
+  "sets": [
+    {
+      "file": "sample_comments.txt",
+      "title": "Course feedback",
+      "description": "Course and campus feedback in seven languages (the original demo sample).",
+      "count": 150
+    },
+    {
+      "file": "sets/dissertation_feedback.txt",
+      "title": "Dissertation feedback",
+      "description": "Supervisor comments on dissertation drafts: students, second markers, deadlines, student numbers.",
+      "count": 30,
+      "languages": {
+        "en": 30
+      }
+    },
+    {
+      "file": "sets/emails.txt",
+      "title": "E-mails",
+      "description": "Short and long e-mails with signatures, forwarded quotes, phone numbers, addresses and IBANs.",
+      "count": 30,
+      "languages": {
+        "en": 30
+      }
+    },
+    {
+      "file": "sets/meeting_notes.txt",
+      "title": "Meeting notes",
+      "description": "Minutes with attendee lists, initials in action points, candidates and case numbers.",
+      "count": 25,
+      "languages": {
+        "en": 25
+      }
+    },
+    {
+      "file": "sets/support_tickets.txt",
+      "title": "Support tickets",
+      "description": "Helpdesk tickets with usernames, device names, employee and student numbers.",
+      "count": 30,
+      "languages": {
+        "en": 30
+      }
+    },
+    {
+      "file": "sets/reference_letters.txt",
+      "title": "Reference letters",
+      "description": "Long letters of recommendation with referee signature blocks.",
+      "count": 20,
+      "languages": {
+        "en": 20
+      }
+    },
+    {
+      "file": "sets/tricky_cases.txt",
+      "title": "Tricky cases",
+      "description": "Names that are common words, initials, nicknames, quoted speech, spelled-out e-mails, all-caps and lowercase names, indirect identifiers, and texts in German, Dutch, French, Spanish, Italian, Portuguese, Greek and mixed languages.",
+      "count": 40,
+      "languages": {
+        "de": 3,
+        "el": 2,
+        "en": 29,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 2,
+        "pt": 1
+      }
+    }
+  ]
+}

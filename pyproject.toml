@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-anonymiser"
+dynamic = ["version"]  # single source: anonymizer/_version.py
+description = "Text Anonymiser: anonymise free text such as student feedback (PII redaction, risk flags, paraphrase, thematic aggregation with differentially private counts)."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+dependencies = [
+    "spacy>=3.8.18",
+    "spacy-transformers>=2.0.3",
+    "lingua-language-detector>=2.2.0",
+    "pydantic>=2.14.3",
+    "torch>=2.14.1",
+    "gliner>=0.2.30",
+    "tqdm>=4.70.1",
+    "rich>=15.0.0",
+    "pyyaml>=6.0.3",
+    "numpy>=2.4.6",
+    "phonenumbers>=9.0.43",
+    "diffprivlib>=0.6.6",
+    "scikit-learn>=1.8.0,<1.9",
+]
+
+[project.urls]
+Source = "https://github.com/all-hands/text-anonymiser-demo"
+
+[project.optional-dependencies]
+llm = ["ollama>=0.6.3", "anthropic>=2.8.0", "httpx>=0.28.1"]
+ui = ["streamlit>=1.67.0", "pandas>=3.1.1", "plotly>=7.1.0", "matplotlib>=3.11.2"]
+benchmark = [
+    "sentence-transformers>=6.2.0",
+    "transformers>=5.22.2",
+    "openai>=3.49.0",
+    "matplotlib>=3.11.2",
+    "plotly>=7.1.0",
+    "bert-score>=0.3.13",
+]
+presidio = ["presidio-analyzer>=2.2.366"]
+export = ["python-docx>=1.2.0", "pylatexenc>=2.11", "openpyxl>=3.1.5"]
+dev = ["pytest>=9.2.0", "ruff==0.17.4"]
+all = ["text-anonymiser[llm,ui,benchmark,export,presidio]"]
+
+[project.scripts]
+text-anonymiser = "anonymize:main"
+text-anonymiser-bench = "benchmark_cli:main"
+
+[tool.setuptools]
+py-modules = ["anonymize", "benchmark_cli", "app_common", "app_catalogues", "app_privacy_figures", "app_results", "app_review", "app_settings", "app_sidebar", "dashboard"]
+
+[tool.setuptools.packages.find]
+include = ["anonymizer*", "benchmark*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "anonymizer._version.__version__" }
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+ignore = [
+    "C408",
+]

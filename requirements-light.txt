@@ -1,0 +1,11 @@
+rich>=15.0.0
+tqdm>=4.70.1
+pyyaml>=6.0.3
+numpy>=2.4.6,<2.5.0
+pytest>=9.2.0
+pydantic>=2.14.3
+diffprivlib>=0.6.6
+scikit-learn>=1.8.0,<1.9
+pylatexenc>=2.11
+lingua-language-detector>=2.2.0
+phonenumbers>=9.0.43

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+# WARNING: ruff's version is pinned in more than one place. Change every pin
+# together: ruff's default rules change between releases.
+ruff==0.17.4

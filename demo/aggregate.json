@@ -1,0 +1,709 @@
+{
+  "themes": [
+    {
+      "name": "Clear, engaged teaching and course materials",
+      "summary": "Lecturers, seminar leaders and tutors are the clear strength here: students praise patient explanations, real datasets, prompt feedback and staff who check understanding before moving on. Criticism centres on what surrounds the teaching. Course websites carry outdated reading lists and dead links, slides arrive after lectures rather than before, and some handouts still use old syntax or editions. Recordings and captions have also been left uncorrected. Students ask for slides before sessions and refreshed materials, so classes are not spent reconciling versions.",
+      "subthemes": [
+        {
+          "name": "Praise for clear, patient lecturers",
+          "source_indices": [
+            4,
+            8,
+            17,
+            26,
+            31,
+            37,
+            46,
+            50
+          ]
+        },
+        {
+          "name": "Practical support from tutors and workshops",
+          "source_indices": [
+            9,
+            29,
+            32,
+            40,
+            43,
+            53
+          ]
+        },
+        {
+          "name": "Course materials and coursework out of step",
+          "source_indices": [
+            17,
+            25,
+            33,
+            39,
+            45,
+            47,
+            48
+          ]
+        }
+      ],
+      "recommendations": [
+        "Require each module team to check course pages and reading lists before term starts, with one named owner, and to publish slides the evening before each session.",
+        "Check lecture recordings against the final slides and correct automatic captions for technical terms before each exam block, so students who rely on captions are not disadvantaged."
+      ],
+      "comment_count": 20,
+      "source_indices": [
+        4,
+        8,
+        9,
+        17,
+        25,
+        26,
+        29,
+        31,
+        32,
+        33,
+        37,
+        39,
+        40,
+        43,
+        45,
+        46,
+        47,
+        48,
+        50,
+        53
+      ]
+    },
+    {
+      "name": "Assessment, marking and feedback",
+      "summary": "The main concern is that marking criteria changed after coursework was set or submitted, sometimes without notice, leaving students with marks they could not match to the published rubric. Several ask for moderated second marking and appeals judged against the original standard. Some comments praise detailed briefs and helpful feedback, but say rule changes arrive too late to be useful. Other comments say briefs ask for methods or case studies that lectures never covered, and that portfolio reviews are too short to present a year's work.",
+      "subthemes": [
+        {
+          "name": "Marking criteria changed or unexplained",
+          "source_indices": [
+            13,
+            20,
+            35,
+            44,
+            49,
+            52
+          ]
+        },
+        {
+          "name": "Coursework not matching lectures",
+          "source_indices": [
+            25,
+            34,
+            41,
+            42,
+            54
+          ]
+        },
+        {
+          "name": "Portfolio review slots too short",
+          "source_indices": [
+            29,
+            36,
+            38,
+            51
+          ]
+        }
+      ],
+      "recommendations": [
+        "Freeze marking rubrics once a brief is published, and tell students in writing about any change so that appeals are judged against the original criteria.",
+        "Check each coursework brief against the lecture programme before release, and extend portfolio review slots to at least thirty minutes with a follow-up option."
+      ],
+      "comment_count": 15,
+      "source_indices": [
+        13,
+        20,
+        25,
+        29,
+        34,
+        35,
+        36,
+        38,
+        41,
+        42,
+        44,
+        49,
+        51,
+        52,
+        54
+      ]
+    },
+    {
+      "name": "Campus IT, network and digital access",
+      "summary": "IT support gets mixed reviews. A few colleagues and desk staff are praised for fast, attentive help, but many students describe account lockouts left unresolved for days or weeks, unanswered tickets and phone lines that drop calls. The network is the most time-sensitive problem: connections drop during timed online exams while the clock keeps running, and no wired fallback is offered. Lecture recordings are valued, though audio is sometimes quiet and automatic captions get technical terms wrong. Students want a status page, a named owner for each case and reliable exam connectivity.",
+      "subthemes": [
+        {
+          "name": "Login and helpdesk delays",
+          "source_indices": [
+            2,
+            55,
+            71,
+            77
+          ]
+        },
+        {
+          "name": "Praise for responsive IT support",
+          "source_indices": [
+            6,
+            60,
+            72
+          ]
+        },
+        {
+          "name": "Unreliable network during online exams",
+          "source_indices": [
+            18,
+            43,
+            61,
+            73
+          ]
+        },
+        {
+          "name": "Recordings, audio and captions",
+          "source_indices": [
+            8,
+            45,
+            63,
+            74
+          ]
+        }
+      ],
+      "recommendations": [
+        "Publish a service target for account lockouts and a live status page showing known faults, so students can see whether their ticket is moving.",
+        "Survey network coverage in reading rooms and halls, offer a wired fallback for online exams, and give time lost to outages back on the clock."
+      ],
+      "comment_count": 15,
+      "source_indices": [
+        2,
+        6,
+        8,
+        18,
+        43,
+        45,
+        55,
+        60,
+        61,
+        63,
+        71,
+        72,
+        73,
+        74,
+        77
+      ]
+    },
+    {
+      "name": "Library, study spaces and teaching rooms",
+      "summary": "Library staff are praised for patient, practical help, but access is the main complaint. Group rooms are booked too far ahead, walk-in students are turned away, and short opening hours in exam periods squeeze revision for students with shifts or jobs. Visitors find out registration requirements too late. In teaching rooms, students and staff describe stuffy or noisy rooms, faulty projectors, broken booth furniture and empty printer toner, and say reports made through forms often go unanswered. A shared fault list would help.",
+      "subthemes": [
+        {
+          "name": "Library hours and walk-in access",
+          "source_indices": [
+            1,
+            14,
+            56,
+            58,
+            62,
+            76,
+            77
+          ]
+        },
+        {
+          "name": "Room comfort and equipment",
+          "source_indices": [
+            26,
+            29,
+            57,
+            58,
+            59,
+            64,
+            78
+          ]
+        }
+      ],
+      "recommendations": [
+        "Keep a share of study rooms and bays free for walk-in use until late morning, and extend exam-period opening hours, especially in the evenings and at weekends.",
+        "Add a pre-session equipment and ventilation check for teaching rooms, and publish visitor registration requirements before people travel to campus."
+      ],
+      "comment_count": 13,
+      "source_indices": [
+        1,
+        14,
+        26,
+        29,
+        56,
+        57,
+        58,
+        59,
+        62,
+        64,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "name": "Campus facilities, parking and safety",
+      "summary": "This is the most urgent group, and it contains no praise. Students and staff report heating faults in halls left for weeks despite repeated reports, noisy or under-performing lab extraction systems, fume cupboards waiting months for parts, and a long backlog of open repair jobs. Car park barriers and number-plate sensors fail regularly, helplines go to voicemail, and refunds need reference numbers nobody provides. Night-time lighting on paths and cycle routes is out for long periods, and incident calls have gone unanswered. Clear repair deadlines, named contacts and a monitored line would reduce the risk of escalation.",
+      "subthemes": [
+        {
+          "name": "Slow repairs in halls and labs",
+          "source_indices": [
+            10,
+            30,
+            79,
+            81,
+            85
+          ]
+        },
+        {
+          "name": "Car park barriers and sensors",
+          "source_indices": [
+            21,
+            80,
+            84
+          ]
+        },
+        {
+          "name": "Night lighting and incident response",
+          "source_indices": [
+            28,
+            82,
+            83,
+            86
+          ]
+        }
+      ],
+      "recommendations": [
+        "Set fixed response deadlines for urgent repairs, starting with heating and laboratory extraction, and publish a weekly list of open jobs for each building.",
+        "Carry out a monthly lighting sweep on pedestrian and cycle routes, and provide a monitored incident line with logged response times that can be reviewed."
+      ],
+      "comment_count": 12,
+      "source_indices": [
+        10,
+        21,
+        28,
+        30,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "name": "Catering and food services",
+      "summary": "Catering gets largely positive feedback. The vegan menu, friendly and attentive staff, fresh breakfasts and good coffee are all praised, and some counter teams are said to remember regulars. Complaints concentrate at lunchtime, when queues are long and vegetarian options and ready meals sell out early with no stock information. Card readers reject payments, including staff cards on overnight vending machines, and students with coeliac disease cannot find allergen or gluten details on grab-and-go items. Requests include pre-ordering, stock boards, nutrition labels and a hot option on night shifts.",
+      "subthemes": [
+        {
+          "name": "Lunchtime queues and early sell-outs",
+          "source_indices": [
+            3,
+            65,
+            68,
+            75
+          ]
+        },
+        {
+          "name": "Praise for menu, staff and coffee",
+          "source_indices": [
+            3,
+            11,
+            66,
+            70,
+            78
+          ]
+        },
+        {
+          "name": "Card reader and nutrition information",
+          "source_indices": [
+            11,
+            67,
+            69,
+            75
+          ]
+        }
+      ],
+      "recommendations": [
+        "Show stock levels on a board or app, offer lunchtime pre-ordering, and keep a few ready meals back for the afternoon peak.",
+        "Label every grab-and-go item with allergen, gluten and nut symbols, and show calorie information on self-service tills and vending machines before payment.",
+        "Fix card reader faults on tills and vending machines, accept staff cards on overnight machines, and add a hot option for night shifts."
+      ],
+      "comment_count": 10,
+      "source_indices": [
+        3,
+        11,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        75,
+        78
+      ]
+    },
+    {
+      "name": "Administration, payroll and student services",
+      "summary": "Payroll is the sharpest complaint: several staff were paid late after timesheets or bank details were submitted but not recorded, expense claims sat in approval queues with no visible status, and payroll lines went unanswered. Registration and counter staff are praised for careful, friendly service, but queues are long, counters close early and some enrolment letters contained errors. Advice staff are highly praised, yet appointment slots disappear within minutes and cancellations are not announced. Timetable changes are often missed. Students want receipts, status tracking and single clear messages.",
+      "subthemes": [
+        {
+          "name": "Payroll and expense claim delays",
+          "source_indices": [
+            15,
+            23,
+            103,
+            104,
+            112
+          ]
+        },
+        {
+          "name": "Registration and counter service",
+          "source_indices": [
+            16,
+            105,
+            106,
+            107
+          ]
+        },
+        {
+          "name": "Advice centre praised, booking gaps",
+          "source_indices": [
+            22,
+            108,
+            109,
+            126
+          ]
+        },
+        {
+          "name": "Timetable changes communicated poorly",
+          "source_indices": [
+            5,
+            110,
+            111
+          ]
+        }
+      ],
+      "recommendations": [
+        "Give every submitted form, timesheet and claim a receipt and a visible status, with a named backup approver and an interim payment when pay is delayed.",
+        "Release advice and fund appointments in daily batches with same-day slots and cancellation alerts, and email students whenever a timetable or class changes."
+      ],
+      "comment_count": 16,
+      "source_indices": [
+        5,
+        15,
+        16,
+        22,
+        23,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        126
+      ]
+    },
+    {
+      "name": "Scheduling, communication and remote working",
+      "summary": "Short-notice change is the common thread. Staff and students report meetings, rotas, timetables and seminars cancelled or moved with little notice, sometimes posted only to calendars or shared inboxes. Remote colleagues say decisions are made in the room before they join, and hybrid meetings suffer from missing cameras, weak audio and no named host for online attendees. Some onboarding weeks are praised, but new starters describe late welcome packs, equipment and accounts. Respondents ask for at least a working day's notice for changes, two weeks for rotas and a consistent way to inform remote people.",
+      "subthemes": [
+        {
+          "name": "Schedules changed or cancelled at short notice",
+          "source_indices": [
+            7,
+            24,
+            88,
+            89,
+            102
+          ]
+        },
+        {
+          "name": "Hybrid and remote participation",
+          "source_indices": [
+            12,
+            27,
+            87,
+            98,
+            101
+          ]
+        },
+        {
+          "name": "Onboarding materials arrived late",
+          "source_indices": [
+            19,
+            91,
+            100
+          ]
+        }
+      ],
+      "recommendations": [
+        "Publish rotas and timetables at least two weeks ahead, and message everyone affected whenever a meeting, shift or session changes or is cancelled.",
+        "Equip hybrid rooms with a working camera and microphone, name a host for online attendees, and record decisions in the shared channel.",
+        "Send onboarding packs with the offer letter, and set up accounts and equipment a week before the start date."
+      ],
+      "comment_count": 13,
+      "source_indices": [
+        7,
+        12,
+        19,
+        24,
+        27,
+        87,
+        88,
+        89,
+        91,
+        98,
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "name": "Wellbeing, counselling and accessibility",
+      "summary": "Counsellors and wellbeing advisers are warmly praised for making students feel safe and for continuity of support. The main problem is waiting: students report counselling waits of weeks or months, with no date given and no interim contact. Disability and exam arrangements are also at risk. Agreed adjustments such as separate rooms, seating or extra time were changed at short notice or not confirmed in writing, and marking rubric changes were not shared with students who had adjustments. Lift outages affected access for wheelchair users. Students want published waiting times and locked, confirmed arrangements.",
+      "subthemes": [
+        {
+          "name": "Counselling waiting times",
+          "source_indices": [
+            113,
+            114
+          ]
+        },
+        {
+          "name": "Disability adjustments and exam arrangements",
+          "source_indices": [
+            52,
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "name": "Praise for wellbeing staff",
+          "source_indices": [
+            114,
+            118
+          ]
+        }
+      ],
+      "recommendations": [
+        "Publish average counselling waiting times each week, and offer short interim check-ins or a group taster session while students are on the list.",
+        "Lock agreed exam and accessibility arrangements on the system, confirm any room change in writing at least a week before each paper, and list accessible rooms by default."
+      ],
+      "comment_count": 7,
+      "source_indices": [
+        52,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ]
+    },
+    {
+      "name": "Housing and accommodation",
+      "summary": "Housing feedback centres on deposits, contracts and charges. Students report deposits not returned or protected, tenancies signed on their behalf, unexplained early-exit fees and heating charges the brochure did not mention. Shared houses raise concerns about cleaning, quiet hours, pests and a fire door propped open, and students feel offices lack the power to enforce agreements. Newcomers struggle to find affordable rooms: listings are mostly in English, deposits are high, and landlords ask for a local bank account. Plain-English contract summaries and multilingual listings are the main requests.",
+      "subthemes": [
+        {
+          "name": "Rent, deposits and contracts",
+          "source_indices": [
+            92,
+            93,
+            95
+          ]
+        },
+        {
+          "name": "Noise, safety and shared spaces in housing",
+          "source_indices": [
+            96,
+            99
+          ]
+        },
+        {
+          "name": "Finding accommodation as a newcomer",
+          "source_indices": [
+            90,
+            94,
+            97
+          ]
+        }
+      ],
+      "recommendations": [
+        "Publish a plain-English summary of every charge and of the deposit protection process, and give students a checklist to read before they sign any tenancy.",
+        "Publish housing listings in several languages with deposit and bank requirements shown, and open a welcome desk for international students arriving in the term.",
+        "Set a cleaning rota and a named contact for shared houses, and print quiet hours and fire safety rules in the welcome pack."
+      ],
+      "comment_count": 8,
+      "source_indices": [
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        99
+      ]
+    },
+    {
+      "name": "Fees, funding and finance",
+      "summary": "Payment delays dominate this group. Scholarship and maintenance grant payments arrive late or stop, and students are told a file is with finance without anyone saying where it is or when it will clear, sometimes because old bank details were still on record. Tuition charged twice led to refunds that took weeks, with no single confirmation or itemised invoice. Hardship fund applicants wait several weeks, unsure whether carers are prioritised, which documents are needed or how to appeal. Advice staff who helped students complete applications are praised, but students want status updates and warnings of delay.",
+      "subthemes": [
+        {
+          "name": "Scholarship and grant payment delays",
+          "source_indices": [
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "name": "Tuition fee invoices and refunds",
+          "source_indices": [
+            122,
+            123
+          ]
+        },
+        {
+          "name": "Hardship fund support",
+          "source_indices": [
+            124,
+            125,
+            126
+          ]
+        }
+      ],
+      "recommendations": [
+        "Send students a status update when a payment or refund is submitted, and warn them in advance when a stipend or grant is likely to be late.",
+        "Publish hardship fund criteria, required documents, decision times and an appeal route, and let students book fund appointments online.",
+        "Check bank details before every payment run, and send one itemised invoice and one refund confirmation email rather than several separate messages."
+      ],
+      "comment_count": 8,
+      "source_indices": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ]
+    },
+    {
+      "name": "Careers, placements and internships",
+      "summary": "Placement matching is generally praised as quick and well run, and employer events are valued when engineers and graduate recruiters attend. The weak points are supervision: mentors who are often unavailable, check-ins that are cancelled or never happen, unclear sign-off for work that reaches clients or patients, and placements on night rotas without a named contact. Careers appointments are hard to book and too short, and advisers often assume students rather than people already in work or returning to it. Event feedback includes disorganised stands, recruiters leaving early and no information on visas or deadlines.",
+      "subthemes": [
+        {
+          "name": "Placement matching and supervision",
+          "source_indices": [
+            127,
+            128,
+            129,
+            130
+          ]
+        },
+        {
+          "name": "Careers service appointments",
+          "source_indices": [
+            38,
+            131,
+            132,
+            133,
+            134
+          ]
+        },
+        {
+          "name": "Employer events and networking",
+          "source_indices": [
+            135,
+            136,
+            137,
+            138
+          ]
+        }
+      ],
+      "recommendations": [
+        "Give each placement student a named mentor outside their deadline-setting team, a written monthly objectives agreement and a fixed fortnightly check-in that is not cancelled.",
+        "Open careers appointments for at least a week ahead, offer longer and evening slots, and provide advisers who understand returners, alumni and people already in work.",
+        "Brief employers before fairs, send engineers and recruiters from the teams with open roles, and publish a printed sheet with deadlines, visa and sponsorship details."
+      ],
+      "comment_count": 13,
+      "source_indices": [
+        38,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ]
+    },
+    {
+      "name": "Workplace culture, management and HR",
+      "summary": "One-to-ones are the most frequent request. Staff report meetings cancelled repeatedly, diary slots marked optional, and conversations held only in passing, with no written record of agreed actions. Workload and leave are a related concern: parents ask for agreed hours in contracts, unpaid overtime is normal at busy times, and leave is approved late or refused without reasons. Promotion and recognition are also unclear, with vague criteria, unrecognised training and suggestions, and eligible people told that budget has run out. Several staff want protected meetings, published progression frameworks and written reasons for decisions.",
+      "subthemes": [
+        {
+          "name": "Line management and one-to-ones",
+          "source_indices": [
+            139,
+            140,
+            141,
+            142
+          ]
+        },
+        {
+          "name": "Workload, overtime and leave",
+          "source_indices": [
+            143,
+            144,
+            145,
+            146
+          ]
+        },
+        {
+          "name": "Recognition and career progression",
+          "source_indices": [
+            147,
+            148,
+            149,
+            150
+          ]
+        }
+      ],
+      "recommendations": [
+        "Protect one-to-ones in calendars, rebook any cancelled meeting within five working days, and record agreed actions on a short shared template.",
+        "Publish a limit on out-of-hours requests, a visible weekend cover rota, and a written rule that taking leave will not count against anyone at review.",
+        "Publish promotion and recognition criteria in a progression framework, decide eligibility before budget, and give written reasons for every decision."
+      ],
+      "comment_count": 12,
+      "source_indices": [
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ]
+    }
+  ]
+}

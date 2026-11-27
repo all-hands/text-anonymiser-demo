@@ -1,0 +1,7 @@
+[server]
+headless = true
+
+# SECURITY: Telemetry off. The app processes personal data, so no usage stats
+# may be sent to Streamlit's collectors.
+[browser]
+gatherUsageStats = false
